@@ -69,6 +69,7 @@ Commercial, cloud-hosted Public API Marketplace and Directory platforms. Sorted 
 | **[Zapier App Directory](https://zapier.com/apps)** | **$5.0B Valuation** (~$340M+ ARR) | **$19.99/month** (Professional tier billed annually) or **$29.99/mo** month-to-month | **Free Forever**: 100 tasks/month, two-step Zaps only (1 trigger + 1 action), 15-minute update polling interval, basic core apps | Integration & workflow directory connecting 7,000+ app APIs with no-code trigger-action automation |
 | **[RapidAPI Hub](https://rapidapi.com/hub)** | **$100M–$106M Acquisition** (Peak $1.0B Valuation; ~$24M ARR) | **$10–$29/month** (Pro plan starting tier for consumers); **25% platform fee** on publisher API sales | **Free Forever**: Up to 1,000 calls/hour & 500,000 calls/month on basic free consumer tiers; free listing for publishers | World's largest commercial multi-provider API marketplace with integrated subscription billing, key management, and analytics |
 | **[APIs.guru](https://apis.guru)** | **Community-Maintained / Non-Commercial** ($0 ARR, Bootstrapped OSS) | **100% Free** ($0/month; no paid tiers or listing fees) | **Free Forever**: Unlimited search & API catalog access (OpenAPI 2.0/3.x specs for 2,500+ APIs covering 100k+ endpoints) | "Wikipedia for Web APIs"; community-driven open directory and machine-readable specification repository |
+| **[MartLLM](https://martllm.com)** | **Bootstrapped, private** (revenue undisclosed) | **$5 minimum top-up** (prepaid credit, no subscription) | **No free tier**; browsing, the model list and quotes work without an account | Multi-seller AI model marketplace: 1,462 text, image, video, audio models where sellers compete on price and each request is quoted before it runs |
 
 ---
 
@@ -91,6 +92,11 @@ Commercial, cloud-hosted Public API Marketplace and Directory platforms. Sorted 
 - 🏷️ **Type:** Community-driven machine-readable API definition directory  
 - 💳 **Pricing:** 100% Free (Open Access / CC0)  
 - 🌟 **Details:** APIs.guru provides a searchable directory of public API definitions in OpenAPI format, described as a "Wikipedia for Web APIs." It hosts 2,529+ API descriptions covering over 108,000 endpoints, with automated updates and conversion to OpenAPI 3.0. The key requirement for listing is a stable URL to a machine-readable definition. All data is accessible via a REST API, making it a foundational resource for code generation and tooling.
+
+### MartLLM
+- 🏷️ **Type:** Multi-seller AI model marketplace with per-request price quotes
+- 💳 **Pricing:** Paid only, prepaid credit from $5; failed calls bill $0; no subscription and no free tier
+- 🌟 **Details:** MartLLM is a market rather than a reseller with a fixed list. Several sellers list offers per model, a request is routed to the cheapest live offer, and `quote` returns the price before anything runs so the caller can cap it. Covers 1,462 models across text, image, video and sound. Two APIs are OpenAI- and Anthropic-compatible, and a keyless MCP endpoint answers `list_models`, `get_model` and `quote`, so an agent can price work with no account. List prices move with the offers, so any figure is a floor.
 
 ---
 
@@ -221,6 +227,7 @@ DopeForge is an open-source registry built specifically for AI agents (Claude Co
 | **Zapier App Directory** | Proprietary Cloud | Python / React | ❌ (Integration specs) | ❌ | ✅ (Via Zapier Zaps) | ✅ Copilot | No-code app & API workflow automation |
 | **RapidAPI Hub** | Proprietary Cloud | Node.js / React | (Proprietary / OAS import) | ❌ | ✅ (Browser console) | ❌ | Multi-provider monetization & API key billing |
 | **APIs.guru** | Free Web Directory | JavaScript / Cloud | ✅ OpenAPI 2.0 / 3.x | (Data layer) | ❌ | ❌ | Public OpenAPI specification directory |
+| **MartLLM** | Proprietary Cloud | Undisclosed | ❌ (JSON model list) | ❌ | ✅ (Quote, no account) | ✅ MCP Server | Cheapest-offer model routing with a price quote per call |
 | **Public APIs (public-apis)** | Open Source (MIT) | Markdown | ❌ (Curated List) | ✅ | ❌ | ❌ | Quick discovery of free APIs for side projects |
 | **Public API Lists** | Open Source (MIT) | TypeScript / JSON | ✅ Free JSON API | ✅ | ❌ | ❌ | Searchable web directory with programmatic JSON API |
 | **API Hub (hiteshchoudhary)** | Open Source (MIT) | Node.js / Express | ✅ OpenAPI / Swagger | ✅ | ✅ Full Mock Endpoints | ❌ | Frontend & mobile API testing sandbox |
